@@ -18,7 +18,7 @@ article h2{margin:0;font-size:26px;line-height:1.25}article li{padding:8px 4px}l
 </style>
 <header><span><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#076451"/><path d="M9 13a8 8 0 0 1 14-2l1-4m-1 4-5 1M23 19a8 8 0 0 1-14 2l-1 4m1-4 5-1" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>Drive Only Test</span><nav><a href="#setup">Setup</a><a href="#help">Help</a><a href="privacy.html">Privacy</a></nav></header>
 <main>
-<section class="hero"><div><small class="pill">Personal Obsidian sync · v4.6.0</small>
+<section class="hero"><div><small class="pill">Personal Obsidian sync · v4.6.1</small>
 <h1>One test vault.<br><em>Three devices.</em></h1>
 <p>Keep notes on your devices and sync them through your Google Drive. Sign in with Google from Obsidian on desktop, then pair your iPhone.</p>
 <a class="cta" href="#setup">Set up a device ↓</a> &nbsp; <a href="#update">Update the plugin</a></div>
@@ -40,25 +40,25 @@ article h2{margin:0;font-size:26px;line-height:1.25}article li{padding:8px 4px}l
 <p><small>For a fresh Windows installation, use the private ZIP at the original test path. Connect with encrypted pairing from a device you already trust.</small></p></article>
 <article id="mac"><h2>Mac · Sign in with Google</h2>
 <p>For a new Mac, have your separate <b>desktop-client.json</b> ready. Transfer it privately from Windows and store it outside the vault.</p>
-<ol><li><a href="https://drive.google.com/drive/u/0/search?q=Drive-Only-Test-4.6.0.zip" rel="noreferrer">Find the private ZIP on Google Drive ↗</a>Use the Google account that owns the test folder. Extract <b>Drive-Only-Test-4.6.0.zip</b> outside iCloud and other synced folders.</li>
+<ol><li><a href="https://drive.google.com/drive/u/0/search?q=Drive-Only-Test-4.6.1.zip" rel="noreferrer">Find the private ZIP on Google Drive ↗</a>Use the Google account that owns the test folder. Extract <b>Drive-Only-Test-4.6.1.zip</b> outside iCloud and other synced folders.</li>
 <li>In Obsidian, choose <b>Open folder as vault</b> and select <b>Drive-Only-Test</b>. Enable Drive Only Test in Community plugins.</li>
 <li>Open setup below. In Obsidian, select <b>Choose client JSON and sign in with Google</b>. Choose the JSON once, then sign in on Google’s page. Keep Obsidian open until the browser confirms the connection.</li></ol>
 <a class="cta" href="obsidian://drive-only-test-setup?vault=Drive-Only-Test">Open Google sign-in setup ↗</a>
 <p><small>The browser returns authorization directly to this Mac. Remove temporary JSON copies after verifying sync. If you already paired this device, use Renew with Google.</small></p></article>
 <article id="iphone"><h2>iPhone · Connect securely</h2>
 <p>Already paired on v4.4.0? <a href="#update">Use the built-in updater</a> to keep your current pairing.</p>
-<ol><li>For a new phone, download the <a href="https://drive.google.com/drive/u/0/search?q=Drive-Only-Test-4.6.0.zip" rel="noreferrer">private ZIP</a> and extract it in Files. Move <b>Drive-Only-Test</b> into <b>On My iPhone → Obsidian</b>. Keep a backup of any previous test folder.</li>
+<ol><li>For a new phone, download the <a href="https://drive.google.com/drive/u/0/search?q=Drive-Only-Test-4.6.1.zip" rel="noreferrer">private ZIP</a> and extract it in Files. Move <b>Drive-Only-Test</b> into <b>On My iPhone → Obsidian</b>. Keep a backup of any previous test folder.</li>
 <li>Open the test vault in Obsidian and enable the plugin. On a paired computer, open setup and select <b>Pair another device → Save encrypted file</b>.</li>
 <li>Transfer that file privately to Files. In the iPhone plugin, choose <b>Connect this device</b> or <b>Use encrypted pairing instead</b>. Select the file, type the key shown on your computer and tap <b>Connect and sync</b>.</li></ol>
 <a class="cta" href="obsidian://drive-only-test-setup?vault=Drive-Only-Test">Open iPhone pairing ↗</a>
 <p><small>Keep Obsidian in the foreground during sync. Remove the temporary pairing file when finished.</small></p></article>
 <aside>Use these buttons only after opening the test vault. If a link fails, tap the cloud icon or run <b>Drive Only Test → Open setup</b>. Never enter tokens, keys or client files on this site.</aside></section>
-<section id="update"><h2>Update to 4.6.0</h2>
+<section id="update"><h2>Update to 4.6.1</h2>
 <p>In the test vault, open setup and select <b>Check for signed updates → Install update</b>. Restart Obsidian and check the version in Community plugins. Versions before 4.3 require the private ZIP.</p>
-<p>This release checks that your Drive folder is private, retries failed index saves and lists notes held for review. It also handles deletion during upload and ignores version changes when the content is unchanged.</p></section>
+<p>This release enables automatic sync for Welcome.md. It checks that your Drive folder is private, retries failed index saves and lists notes held for review. It also handles deletion during upload and ignores version changes when the content is unchanged.</p></section>
 <section id="help"><h2>Verify sync and recover files</h2>
 <details><summary>How do I check both directions?</summary><p>Create a temporary note on one device and edit it on another. Check the change on the first device before deleting the temporary note. Active devices check Drive about every five seconds. Network errors or sleep can delay updates.</p></details>
-<details><summary>Which files sync?</summary><p>Markdown, Canvas, PNG, JPEG, WebP, GIF and PDF files up to 5 MiB each. Hidden files, plugin settings and the root Welcome.md stay local. Use one sync service for this folder.</p></details>
+<details><summary>Which files sync?</summary><p>Markdown, Canvas, PNG, JPEG, WebP, GIF and PDF files up to 5 MiB each. Welcome.md now syncs like any other note. Hidden files, plugin settings and the installer instructions stay local. Use one sync service for this folder.</p></details>
 <details><summary>What happens when I delete a note?</summary><p>Deleting a synced file in Obsidian can move the Drive copy and unchanged device copies to Trash. For recovery, pause editing, restore from Drive Trash and verify the file before continuing. Keep independent backups.</p></details>
 <details><summary>Why is a file held for review?</summary><p>Check the setup panel for names. Save copies outside the vault before resolving edits, missing files or names that differ only by capitalization. If the privacy check fails, inspect sharing for the test folder and files before retrying.</p></details>
 <details><summary>Where does my data go?</summary><p>The plugin uses your Google OAuth project and the drive.file permission to access files used with the app. Google handles sign-in. The plugin connects directly to Google Drive. This site hosts instructions and app links only. Notes are not end-to-end encrypted by this plugin.</p></details></section>
@@ -75,3 +75,4 @@ const initial=location.hash.slice(1);
 selectDevice(devices.includes(initial)?initial:/iPhone|iPad/.test(navigator.userAgent)?'iphone':/Mac/.test(navigator.platform)?'mac':'windows');
 for(const a of document.querySelectorAll('.device a'))a.addEventListener('click',e=>{e.preventDefault();selectDevice(a.hash.slice(1));history.replaceState(null,'',a.hash)});
 </script></html>
+
